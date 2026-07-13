@@ -163,11 +163,9 @@ SQL-Capstone-Project/
 
 **Janani Sowndharya**
 
-📧 Email: your-email@example.com
+📧 Email: jananientri29@gmail.com
 
 🔗 GitHub: https://github.com/jananisai29
-
-🔗 LinkedIn: https://www.linkedin.com/in/your-linkedin-profile
 
 ---
 
